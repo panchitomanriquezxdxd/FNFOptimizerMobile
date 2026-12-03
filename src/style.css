@@ -1,0 +1,26 @@
+:root { --bg:#17121f; --card:#241c31; --text:#f4effb; --muted:#b3a6c6; --line:#43355a; --accent:#ffd23f; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.45 system-ui, sans-serif; }
+main { max-width:520px; margin:0 auto; padding:24px 16px 48px; }
+h1 { font-size:1.7rem; margin:8px 0 4px; }
+h2 { font-size:1.4rem; margin:0 0 4px; }
+header p, .hint { color:var(--muted); }
+.hint { font-size:.85rem; margin:4px 0 0; }
+.arrows { display:flex; gap:6px; }
+.arrows i { width:34px; height:34px; display:grid; place-items:center; border-radius:8px; font-style:normal; font-weight:900; color:#17121f; }
+.arrows i:nth-child(1){background:#c24b99}.arrows i:nth-child(2){background:#00e5ff}.arrows i:nth-child(3){background:#12fa05}.arrows i:nth-child(4){background:#f9393f}
+.drop { display:block; border:2px dashed var(--line); border-radius:14px; padding:22px 16px; text-align:center; background:var(--card); overflow-wrap:anywhere; }
+.drop input { position:absolute; opacity:0; width:1px; height:1px; }
+.drop:focus-within { border-color:var(--accent); }
+.field { display:block; margin-top:18px; font-weight:600; }
+select { display:block; width:100%; margin-top:6px; padding:12px; font:inherit; color:var(--text); background:var(--card); border:1px solid var(--line); border-radius:10px; }
+.check { display:flex; gap:10px; margin-top:18px; align-items:flex-start; }
+.check input { width:20px; height:20px; flex:none; accent-color:var(--accent); }
+button, .button { display:block; width:100%; margin-top:22px; padding:15px; font:inherit; font-weight:700; text-align:center; text-decoration:none; border:0; border-radius:12px; background:var(--accent); color:#17121f; cursor:pointer; }
+button:disabled { opacity:.5; }
+.secondary { background:transparent; color:var(--text); border:1px solid var(--line); }
+#status, #result { margin-top:24px; }
+progress { width:100%; height:14px; accent-color:var(--accent); }
+#label, #notes { overflow-wrap:anywhere; color:var(--muted); font-size:.85rem; }
+#notes { padding-left:18px; }
+[hidden] { display:none !important; }

@@ -1,0 +1,9 @@
+{
+  "name": "fnf-optimizer-mobile",
+  "version": "1.0.0",
+  "description": "Optimizador de mods de FNF (Psych Engine, V-Slice, Codename Engine) para móviles",
+  "bin": { "fnfopt": "cli.js" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "private": true
+}
